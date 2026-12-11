@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git Truck",
+    "description": "在右侧栏打开本项目的 Git Truck（点侧栏的添加按钮，或会话标题栏的卡车按钮）。git-truck 由 Harness 在 127.0.0.1 上托管，首次使用时通过 npx 安装。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

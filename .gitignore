@@ -1,0 +1,4 @@
+# Local indexes and disposable browser/diagnostic evidence can contain URL capabilities.
+.codegraph/
+evidence/
+node_modules/

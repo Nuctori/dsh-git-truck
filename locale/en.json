@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git Truck",
+    "description": "Opens Git Truck for the Session's project in the right Sidebar (add control, or the truck button in the Session header). The Host runs git-truck on 127.0.0.1 and installs it with npx on first use.",
+    "detail": "docs/DETAIL.md"
+  }
+}
